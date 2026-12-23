@@ -1,0 +1,250 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* PocketDriveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* PocketDriveApp.swift */; };
+		A10000020000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000002 /* Models.swift */; };
+		A10000030000000000000003 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000003 /* Formatters.swift */; };
+		A10000040000000000000004 /* DriveAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000004 /* DriveAPIClient.swift */; };
+		A10000050000000000000005 /* ConnectionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000005 /* ConnectionStore.swift */; };
+		A10000060000000000000006 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000006 /* ConnectView.swift */; };
+		A10000070000000000000007 /* FileRowAndGridViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000070000000000000007 /* FileRowAndGridViews.swift */; };
+		A10000080000000000000008 /* FilePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000080000000000000008 /* FilePreviewView.swift */; };
+		A10000090000000000000009 /* DriveHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000090000000000000009 /* DriveHomeView.swift */; };
+		A100000B000000000000000B /* JellyfinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000C000000000000000C /* JellyfinClient.swift */; };
+		A100000C000000000000000C /* JellyfinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000D000000000000000D /* JellyfinView.swift */; };
+		A100000D000000000000000D /* BonjourBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000E000000000000000E /* BonjourBrowser.swift */; };
+		A100000E000000000000000E /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000F000000000000000F /* QRScannerView.swift */; };
+		A100000F000000000000000F /* OfflineStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000100000000000000010 /* OfflineStore.swift */; };
+		A100000A000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A200000A000000000000000A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000010000000000000001 /* PocketDrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PocketDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000010000000000000001 /* PocketDriveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketDriveApp.swift; sourceTree = "<group>"; };
+		A20000020000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Models.swift; sourceTree = "<group>"; };
+		A20000030000000000000003 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities/Formatters.swift; sourceTree = "<group>"; };
+		A20000040000000000000004 /* DriveAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Networking/DriveAPIClient.swift; sourceTree = "<group>"; };
+		A20000050000000000000005 /* ConnectionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/ConnectionStore.swift; sourceTree = "<group>"; };
+		A20000060000000000000006 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConnectView.swift; sourceTree = "<group>"; };
+		A20000070000000000000007 /* FileRowAndGridViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/FileRowAndGridViews.swift; sourceTree = "<group>"; };
+		A20000080000000000000008 /* FilePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/FilePreviewView.swift; sourceTree = "<group>"; };
+		A20000090000000000000009 /* DriveHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/DriveHomeView.swift; sourceTree = "<group>"; };
+		A200000C000000000000000C /* JellyfinClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Networking/JellyfinClient.swift; sourceTree = "<group>"; };
+		A200000D000000000000000D /* JellyfinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/JellyfinView.swift; sourceTree = "<group>"; };
+		A200000E000000000000000E /* BonjourBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Networking/BonjourBrowser.swift; sourceTree = "<group>"; };
+		A200000F000000000000000F /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QRScannerView.swift; sourceTree = "<group>"; };
+		A20000100000000000000010 /* OfflineStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities/OfflineStore.swift; sourceTree = "<group>"; };
+		A200000A000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A200000B000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000020000000000000002 /* PocketDrive */,
+				A40000030000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000020000000000000002 /* PocketDrive */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* PocketDriveApp.swift */,
+				A20000020000000000000002 /* Models.swift */,
+				A20000030000000000000003 /* Formatters.swift */,
+				A20000040000000000000004 /* DriveAPIClient.swift */,
+				A20000050000000000000005 /* ConnectionStore.swift */,
+				A20000060000000000000006 /* ConnectView.swift */,
+				A20000070000000000000007 /* FileRowAndGridViews.swift */,
+				A20000080000000000000008 /* FilePreviewView.swift */,
+				A20000090000000000000009 /* DriveHomeView.swift */,
+				A200000C000000000000000C /* JellyfinClient.swift */,
+				A200000D000000000000000D /* JellyfinView.swift */,
+				A200000E000000000000000E /* BonjourBrowser.swift */,
+				A200000F000000000000000F /* QRScannerView.swift */,
+				A20000100000000000000010 /* OfflineStore.swift */,
+				A200000A000000000000000A /* Assets.xcassets */,
+				A200000B000000000000000B /* Info.plist */,
+			);
+			path = PocketDrive;
+			sourceTree = "<group>";
+		};
+		A40000030000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000010000000000000001 /* PocketDrive.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000010000000000000001 /* PocketDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000020000000000000002 /* Build configuration list for PBXNativeTarget "PocketDrive" */;
+			buildPhases = (
+				A60000010000000000000001 /* Sources */,
+				A30000010000000000000001 /* Frameworks */,
+				A70000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketDrive;
+			productName = PocketDrive;
+			productReference = A00000010000000000000001 /* PocketDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A80000010000000000000001 /* Build configuration list for PBXProject "PocketDrive" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000010000000000000001;
+			productRefGroup = A40000030000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000010000000000000001 /* PocketDrive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000A000000000000000A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* PocketDriveApp.swift in Sources */,
+				A10000020000000000000002 /* Models.swift in Sources */,
+				A10000030000000000000003 /* Formatters.swift in Sources */,
+				A10000040000000000000004 /* DriveAPIClient.swift in Sources */,
+				A10000050000000000000005 /* ConnectionStore.swift in Sources */,
+				A10000060000000000000006 /* ConnectView.swift in Sources */,
+				A10000070000000000000007 /* FileRowAndGridViews.swift in Sources */,
+				A10000080000000000000008 /* FilePreviewView.swift in Sources */,
+				A10000090000000000000009 /* DriveHomeView.swift in Sources */,
+				A100000B000000000000000B /* JellyfinClient.swift in Sources */,
+				A100000C000000000000000C /* JellyfinView.swift in Sources */,
+				A100000D000000000000000D /* BonjourBrowser.swift in Sources */,
+				A100000E000000000000000E /* QRScannerView.swift in Sources */,
+				A100000F000000000000000F /* OfflineStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA0000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA0000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PocketDrive/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beamvault.ios;
+				PRODUCT_NAME = BeamVault;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PocketDrive/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beamvault.ios;
+				PRODUCT_NAME = BeamVault;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000010000000000000001 /* Build configuration list for PBXProject "PocketDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000010000000000000001 /* Debug */,
+				AA0000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000020000000000000002 /* Build configuration list for PBXNativeTarget "PocketDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000030000000000000003 /* Debug */,
+				AA0000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000010000000000000001 /* Project object */;
+}
